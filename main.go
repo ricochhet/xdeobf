@@ -17,7 +17,7 @@ var (
 )
 
 func version() {
-	fmt.Printf("%s-%s\n", "xdeobf", gitHash)
+	fmt.Printf("%s-%s\n", name, gitHash)
 	fmt.Printf("Build date: %s\n", buildDate)
 	fmt.Printf("Build on: %s\n", buildOn)
 	os.Exit(0)
